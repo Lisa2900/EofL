@@ -1,0 +1,73 @@
+{
+  "name": "Primeras Luces",
+  "description": "Enciende los faros para revelar el camino",
+  "player_start": [
+    50,
+    500
+  ],
+  "lighthouses": [
+    {
+      "x": 200,
+      "y": 450
+    },
+    {
+      "x": 500,
+      "y": 350
+    },
+    {
+      "x": 800,
+      "y": 250
+    }
+  ],
+  "platforms": [
+    {
+      "x": 0,
+      "y": 600,
+      "width": 150,
+      "height": 32,
+      "visible": true
+    },
+    {
+      "x": 180,
+      "y": 550,
+      "width": 100,
+      "height": 32,
+      "visible": false
+    },
+    {
+      "x": 320,
+      "y": 480,
+      "width": 120,
+      "height": 32,
+      "visible": false
+    },
+    {
+      "x": 480,
+      "y": 400,
+      "width": 100,
+      "height": 32,
+      "visible": false
+    },
+    {
+      "x": 620,
+      "y": 320,
+      "width": 120,
+      "height": 32,
+      "visible": false
+    },
+    {
+      "x": 780,
+      "y": 300,
+      "width": 100,
+      "height": 32,
+      "visible": true
+    }
+  ],
+  "powerups": [
+    {
+      "x": 400,
+      "y": 450,
+      "type": "speed"
+    }
+  ]
+}

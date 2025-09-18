@@ -1,0 +1,85 @@
+{
+  "name": "Saltos de Fe",
+  "description": "Conf\u00eda en la luz para guiar tus saltos",
+  "player_start": [
+    50,
+    550
+  ],
+  "lighthouses": [
+    {
+      "x": 250,
+      "y": 400
+    },
+    {
+      "x": 600,
+      "y": 200
+    },
+    {
+      "x": 950,
+      "y": 350
+    }
+  ],
+  "platforms": [
+    {
+      "x": 0,
+      "y": 600,
+      "width": 120,
+      "height": 32,
+      "visible": true
+    },
+    {
+      "x": 200,
+      "y": 500,
+      "width": 80,
+      "height": 32,
+      "visible": false
+    },
+    {
+      "x": 350,
+      "y": 450,
+      "width": 80,
+      "height": 32,
+      "visible": false
+    },
+    {
+      "x": 500,
+      "y": 320,
+      "width": 100,
+      "height": 32,
+      "visible": false
+    },
+    {
+      "x": 650,
+      "y": 250,
+      "width": 80,
+      "height": 32,
+      "visible": false
+    },
+    {
+      "x": 800,
+      "y": 380,
+      "width": 100,
+      "height": 32,
+      "visible": false
+    },
+    {
+      "x": 950,
+      "y": 400,
+      "width": 150,
+      "height": 32,
+      "visible": true
+    }
+  ],
+  "powerups": [
+    {
+      "x": 350,
+      "y": 400,
+      "type": "speed"
+    },
+    {
+      "x": 750,
+      "y": 330,
+      "type": "invincible"
+    }
+  ]
+}
